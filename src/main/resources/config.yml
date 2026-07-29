@@ -1,0 +1,19 @@
+# 鸡的物品复制功能配置
+chicken:
+  # 是否启用鸡的定时产出功能
+  enabled: true
+  # 产出间隔（单位：秒）
+  interval: 600
+  # 每次产出的物品数量
+  amount: 1
+  # 每个区块中最大可以出现几只复制鸡
+  max-per-chunk: 8
+  # 绑定物品后是否让鸡着火（视觉效果，无伤害）
+  fire-effect: true
+
+# 带箱子生物击杀掉落倍数配置
+drop-multiplier:
+  # 是否启用
+  enabled: true
+  # 掉落倍数
+  value: 3

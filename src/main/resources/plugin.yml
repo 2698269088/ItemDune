@@ -1,0 +1,17 @@
+name: ItemDume
+version: '1.0'
+main: top.mcocet.itemDume.ItemDume
+api-version: '1.20'
+folia-supported: true
+authors: [ MCOCET ]
+description: 物品复制
+website: https://home.mcocet.top
+commands:
+  itemdume:
+    description: ItemDume 插件主指令
+    usage: /itemdume <migrate|save|reload|rechd|mark|unmark|help>
+    permission: itemdume.admin
+permissions:
+  itemdume.admin:
+    description: ItemDume 管理员权限
+    default: op
